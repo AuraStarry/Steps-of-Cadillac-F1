@@ -5,7 +5,7 @@
 ## ⚡ 快速入口
 - **階段**: Phase 1 進行中（前端骨架已啟動）
 - **DOING**: 共用 Benchmark Framework 第二階段視覺增強（branding / header hierarchy / SEO polish）
-- **最後更新**: 2026-11-25 Session 96（補齊 R20/R21 實績並完成季末賽程）
+- **最後更新**: 2026-11-29 Session 97（完成 R22 Qatar qualifying 資料）
 
 ## 📋 當前 Phase TODO（按開發順序）
 
@@ -37,9 +37,6 @@
 
 ### Phase 2 — 功能迭代
 10. [ ] 共用 Benchmark Framework（Qualifying / Race） ← DOING
-   - [ ] 2026 R22 Qatar GP qualifying update
-     - [x] 寫入並核對官方 Q1/Q2/Q3 分類、cutoffs 與 Cadillac qualifying context
-     - [ ] 驗證資料、build、commit 與推送
    - [x] 在 `PROJECT.md` 固化本輪 spec：shared page shell、mode switch、Race Benchmark 公式、reporter-mode 雙輸出
    - [x] 更新 `skills/cadillac-reporter-mode/`：單一 research workflow 支援 `historicalContext` + `driverNotes`
    - [x] 定義 race benchmark data shape 與計算規格（最快 Cadillac classified finisher 對 P10，分母採 P10-P15）
