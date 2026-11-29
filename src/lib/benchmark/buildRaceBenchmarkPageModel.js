@@ -108,7 +108,7 @@ function mapRoundToCard(round) {
 
 export async function buildRaceBenchmarkPageModel() {
   const rounds = await loadSeasonRounds();
-  const cards = rounds.map(mapRoundToCard);
+  const cards = rounds.filter(hasRaceData).map(mapRoundToCard);
 
   return {
     mode: 'race',

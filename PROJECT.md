@@ -5,7 +5,7 @@
 ## ⚡ 快速入口
 - **階段**: Phase 1 進行中（前端骨架已啟動）
 - **DOING**: 共用 Benchmark Framework 第二階段視覺增強（branding / header hierarchy / SEO polish）
-- **最後更新**: 2026-11-29 Session 97（完成 R22 Qatar qualifying 資料）
+- **最後更新**: 2026-11-29 Session 98（隱藏尚無 session 資料的未來 round）
 
 ## 📋 當前 Phase TODO（按開發順序）
 
@@ -64,6 +64,11 @@
   3) Change Log
 
 ## 📝 Change Log
+### 2026-11-29
+- Qualifying 與 Race page model 現在都只會將實際含有對應 session `entries` 的 round 送往 cards 和 trend chart；未開賽或尚無該 session 結果的 future round 不再顯示成空白資料區塊。
+- 因此 Qatar 目前僅顯示在 Qualifying，直到正賽資料寫入前不會顯示在 Race；Abu Dhabi 則在兩個 mode 都暫時隱藏。
+- `pnpm build` 通過。
+
 ### 2026-11-29
 - 新增 2026 R22 Qatar GP qualifying data：依 Formula 1 official results 補入完整 22 車 Q1/Q2/Q3 分類與 cutoffs；Russell 以 1:21.695 取得 pole，Bottas／Pérez分別為 P21／P22。
 - 新增 qualifying-only Cadillac Key Context：聚焦 Lusail 的高負載彎與 front-left graining 如何放大 MAC-26 的 operating-window 限制；Bottas 的 FP3 front-wing comparison 與較乾淨 Q1 提供 setup 資訊，Pérez則受週末問題和 setup compromises 所限。Las Vegas 五位罰退僅作正式起跑脈絡，不混入正賽敘事。

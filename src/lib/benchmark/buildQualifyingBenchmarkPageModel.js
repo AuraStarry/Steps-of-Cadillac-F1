@@ -1,6 +1,10 @@
 import { attachCadillacQualifyingBenchmark } from '@/lib/cadillacQualifyingBenchmark';
 import { loadSeasonRounds } from '@/lib/benchmark/loadSeasonRounds';
 
+function hasQualifyingData(round) {
+  return (round.qualifying?.entries ?? []).length > 0;
+}
+
 function mapRoundToCard(round) {
   const withBenchmark = attachCadillacQualifyingBenchmark(round);
   const benchmark = withBenchmark.cadillac?.qualifyingBenchmark;
@@ -47,7 +51,7 @@ function mapRoundToCard(round) {
 
 export async function buildQualifyingBenchmarkPageModel() {
   const rounds = await loadSeasonRounds();
-  const cards = rounds.map(mapRoundToCard);
+  const cards = rounds.filter(hasQualifyingData).map(mapRoundToCard);
 
   return {
     mode: 'qualifying',
