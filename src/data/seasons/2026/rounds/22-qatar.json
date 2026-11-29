@@ -7,13 +7,40 @@
   "country": "Qatar",
   "date": "2026-11-29",
   "cadillac": {
-    "historicalContext": null,
+    "historicalContext": "Lusail's sustained high-speed loading and front-left graining exposed a circuit-to-car mismatch Cadillac had anticipated: Bottas's FP3 front-wing comparison gave the team a clearer setup direction, and his clean Q1 left him closer to the Aston Martins than expected, but still P21. Pérez's weekend was more compromised, with repeated problems and a setup experiment that left the car rear-limited in qualifying; his P22 was compounded on the grid by the five-place Las Vegas collision penalty already carried into Qatar. The result should therefore be read as a tyre-load and operating-window limitation on a demanding circuit, rather than a single-lap execution error alone.",
     "driverNotes": { "PER": null, "BOT": null }
   },
   "qualifying": {
-    "sessionDate": null,
-    "entries": [],
-    "cutoffs": { "Q1Eliminated": [], "Q2Eliminated": [], "Q3": [] }
+    "sessionDate": "2026-11-28",
+    "entries": [
+      { "position": 1, "driver": "George Russell", "driverCode": "RUS", "team": "Mercedes", "bestTime": "1:21.695", "status": "classified", "reached": "Q3", "segments": { "Q1": "1:22.557", "Q2": "1:22.079", "Q3": "1:21.695" } },
+      { "position": 2, "driver": "Andrea Kimi Antonelli", "driverCode": "ANT", "team": "Mercedes", "bestTime": "1:21.823", "status": "classified", "reached": "Q3", "segments": { "Q1": "1:22.708", "Q2": "1:22.373", "Q3": "1:21.823" } },
+      { "position": 3, "driver": "Lando Norris", "driverCode": "NOR", "team": "McLaren", "bestTime": "1:22.175", "status": "classified", "reached": "Q3", "segments": { "Q1": "1:22.993", "Q2": "1:22.540", "Q3": "1:22.175" } },
+      { "position": 4, "driver": "Oscar Piastri", "driverCode": "PIA", "team": "McLaren", "bestTime": "1:22.245", "status": "classified", "reached": "Q3", "segments": { "Q1": "1:23.165", "Q2": "1:22.615", "Q3": "1:22.245" } },
+      { "position": 5, "driver": "Isack Hadjar", "driverCode": "HAD", "team": "Red Bull", "bestTime": "1:22.291", "status": "classified", "reached": "Q3", "segments": { "Q1": "1:22.858", "Q2": "1:22.344", "Q3": "1:22.291" } },
+      { "position": 6, "driver": "Max Verstappen", "driverCode": "VER", "team": "Red Bull", "bestTime": "1:22.332", "status": "classified", "reached": "Q3", "segments": { "Q1": "1:22.833", "Q2": "1:22.435", "Q3": "1:22.332" } },
+      { "position": 7, "driver": "Charles Leclerc", "driverCode": "LEC", "team": "Ferrari", "bestTime": "1:22.955", "status": "classified", "reached": "Q3", "segments": { "Q1": "1:23.369", "Q2": "1:23.005", "Q3": "1:22.955" } },
+      { "position": 8, "driver": "Arvid Lindblad", "driverCode": "LIN", "team": "RB F1 Team", "bestTime": "1:23.032", "status": "classified", "reached": "Q3", "segments": { "Q1": "1:23.438", "Q2": "1:23.071", "Q3": "1:23.032" } },
+      { "position": 9, "driver": "Lewis Hamilton", "driverCode": "HAM", "team": "Ferrari", "bestTime": "1:23.108", "status": "classified", "reached": "Q3", "segments": { "Q1": "1:23.550", "Q2": "1:23.118", "Q3": "1:23.108" } },
+      { "position": 10, "driver": "Liam Lawson", "driverCode": "LAW", "team": "RB F1 Team", "bestTime": "1:23.134", "status": "classified", "reached": "Q3", "segments": { "Q1": "1:24.100", "Q2": "1:23.127", "Q3": "1:23.134" } },
+      { "position": 11, "driver": "Oliver Bearman", "driverCode": "BEA", "team": "Haas F1 Team", "bestTime": "1:23.367", "status": "eliminated", "reached": "Q2", "segments": { "Q1": "1:23.819", "Q2": "1:23.367", "Q3": null } },
+      { "position": 12, "driver": "Pierre Gasly", "driverCode": "GAS", "team": "Alpine F1 Team", "bestTime": "1:23.568", "status": "eliminated", "reached": "Q2", "segments": { "Q1": "1:23.675", "Q2": "1:23.568", "Q3": null } },
+      { "position": 13, "driver": "Gabriel Bortoleto", "driverCode": "BOR", "team": "Audi", "bestTime": "1:23.654", "status": "eliminated", "reached": "Q2", "segments": { "Q1": "1:23.985", "Q2": "1:23.654", "Q3": null } },
+      { "position": 14, "driver": "Franco Colapinto", "driverCode": "COL", "team": "Alpine F1 Team", "bestTime": "1:23.659", "status": "eliminated", "reached": "Q2", "segments": { "Q1": "1:24.274", "Q2": "1:23.659", "Q3": null } },
+      { "position": 15, "driver": "Rafael Câmara", "driverCode": "CAM", "team": "Haas F1 Team", "bestTime": "1:23.863", "status": "eliminated", "reached": "Q2", "segments": { "Q1": "1:24.026", "Q2": "1:23.863", "Q3": null } },
+      { "position": 16, "driver": "Nico Hülkenberg", "driverCode": "HUL", "team": "Audi", "bestTime": "1:23.899", "status": "eliminated", "reached": "Q2", "segments": { "Q1": "1:23.867", "Q2": "1:23.899", "Q3": null } },
+      { "position": 17, "driver": "Carlos Sainz", "driverCode": "SAI", "team": "Williams", "bestTime": "1:24.370", "status": "eliminated", "reached": "Q1", "segments": { "Q1": "1:24.370", "Q2": null, "Q3": null } },
+      { "position": 18, "driver": "Alexander Albon", "driverCode": "ALB", "team": "Williams", "bestTime": "1:24.552", "status": "eliminated", "reached": "Q1", "segments": { "Q1": "1:24.552", "Q2": null, "Q3": null } },
+      { "position": 19, "driver": "Fernando Alonso", "driverCode": "ALO", "team": "Aston Martin", "bestTime": "1:24.710", "status": "eliminated", "reached": "Q1", "segments": { "Q1": "1:24.710", "Q2": null, "Q3": null } },
+      { "position": 20, "driver": "Lance Stroll", "driverCode": "STR", "team": "Aston Martin", "bestTime": "1:25.250", "status": "eliminated", "reached": "Q1", "segments": { "Q1": "1:25.250", "Q2": null, "Q3": null } },
+      { "position": 21, "driver": "Valtteri Bottas", "driverCode": "BOT", "team": "Cadillac F1 Team", "bestTime": "1:25.363", "status": "eliminated", "reached": "Q1", "segments": { "Q1": "1:25.363", "Q2": null, "Q3": null } },
+      { "position": 22, "driver": "Sergio Pérez", "driverCode": "PER", "team": "Cadillac F1 Team", "bestTime": "1:25.799", "status": "eliminated", "reached": "Q1", "segments": { "Q1": "1:25.799", "Q2": null, "Q3": null } }
+    ],
+    "cutoffs": {
+      "Q1Eliminated": ["SAI", "ALB", "ALO", "STR", "BOT", "PER"],
+      "Q2Eliminated": ["BEA", "GAS", "BOR", "COL", "CAM", "HUL"],
+      "Q3": ["RUS", "ANT", "NOR", "PIA", "HAD", "VER", "LEC", "LIN", "HAM", "LAW"]
+    }
   },
   "race": { "sessionDate": "2026-11-29", "entries": [] }
 }

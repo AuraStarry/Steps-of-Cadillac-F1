@@ -37,6 +37,9 @@
 
 ### Phase 2 — 功能迭代
 10. [ ] 共用 Benchmark Framework（Qualifying / Race） ← DOING
+   - [ ] 2026 R22 Qatar GP qualifying update
+     - [x] 寫入並核對官方 Q1/Q2/Q3 分類、cutoffs 與 Cadillac qualifying context
+     - [ ] 驗證資料、build、commit 與推送
    - [x] 在 `PROJECT.md` 固化本輪 spec：shared page shell、mode switch、Race Benchmark 公式、reporter-mode 雙輸出
    - [x] 更新 `skills/cadillac-reporter-mode/`：單一 research workflow 支援 `historicalContext` + `driverNotes`
    - [x] 定義 race benchmark data shape 與計算規格（最快 Cadillac classified finisher 對 P10，分母採 P10-P15）
@@ -64,6 +67,11 @@
   3) Change Log
 
 ## 📝 Change Log
+### 2026-11-29
+- 新增 2026 R22 Qatar GP qualifying data：依 Formula 1 official results 補入完整 22 車 Q1/Q2/Q3 分類與 cutoffs；Russell 以 1:21.695 取得 pole，Bottas／Pérez分別為 P21／P22。
+- 新增 qualifying-only Cadillac Key Context：聚焦 Lusail 的高負載彎與 front-left graining 如何放大 MAC-26 的 operating-window 限制；Bottas 的 FP3 front-wing comparison 與較乾淨 Q1 提供 setup 資訊，Pérez則受週末問題和 setup compromises 所限。Las Vegas 五位罰退僅作正式起跑脈絡，不混入正賽敘事。
+- R22 JSON integrity check 與 `pnpm build` 通過。
+
 ### 2026-11-25
 - 補齊 2026 R20 São Paulo GP `race.entries`：依 Jolpica final classification 寫入 Norris 勝出、Pérez P18／+2 laps，以及 Bottas 因 grid 上 stuck wheel nut 未能起跑的 DNS。
 - 新增 São Paulo `cadillac.driverNotes`：Pérez 聚焦 early progress、repeat slow-stop 問題與 late-rain 對 one-stop 的破壞；Bottas 聚焦 grid 上無法排除的 stuck wheel nut，並維持既有 qualifying-only `historicalContext` 不變。
