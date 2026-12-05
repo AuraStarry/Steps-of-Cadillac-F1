@@ -8,7 +8,16 @@
   "date": "2026-11-29",
   "cadillac": {
     "historicalContext": "Lusail's sustained high-speed loading and front-left graining exposed a circuit-to-car mismatch Cadillac had anticipated: Bottas's FP3 front-wing comparison gave the team a clearer setup direction, and his clean Q1 left him closer to the Aston Martins than expected, but still P21. Pérez's weekend was more compromised, with repeated problems and a setup experiment that left the car rear-limited in qualifying; his P22 was compounded on the grid by the five-place Las Vegas collision penalty already carried into Qatar. The result should therefore be read as a tyre-load and operating-window limitation on a demanding circuit, rather than a single-lap execution error alone.",
-    "driverNotes": { "PER": null, "BOT": null }
+    "driverNotes": {
+      "PER": {
+        "headline": "Pérez converted the back-row start into Cadillac's best result of the day, managing the mandatory stint lengths and a two-stop plan cleanly. His P18 finish was still two laps down, underlining how far the team remained from the cars ahead on Lusail's high-speed, high-degradation layout.",
+        "tag": "clean-two-stop-from-p22"
+      },
+      "BOT": {
+        "headline": "Bottas completed Cadillac's first double finish in five races, but lost time after an off-track mistake and then spent much of the second half yielding to blue flags in dirty air. The team nevertheless banked a full race of data on a circuit that had exposed its tyre-load limitation.",
+        "tag": "double-finish-and-blue-flag-compromise"
+      }
+    }
   },
   "qualifying": {
     "sessionDate": "2026-11-28",
@@ -42,5 +51,31 @@
       "Q3": ["RUS", "ANT", "NOR", "PIA", "HAD", "VER", "LEC", "LIN", "HAM", "LAW"]
     }
   },
-  "race": { "sessionDate": "2026-11-29", "entries": [] }
+  "race": {
+    "sessionDate": "2026-11-29",
+    "entries": [
+      { "position": 1, "driver": "Andrea Kimi Antonelli", "driverCode": "ANT", "team": "Mercedes", "laps": 57, "status": "classified", "officialStatus": "Finished", "finishTime": "1:23:58.209", "gapToLeaderSeconds": 0 },
+      { "position": 2, "driver": "George Russell", "driverCode": "RUS", "team": "Mercedes", "laps": 57, "status": "classified", "officialStatus": "Finished", "finishTime": "+31.476", "gapToLeaderSeconds": 31.476 },
+      { "position": 3, "driver": "Oscar Piastri", "driverCode": "PIA", "team": "McLaren", "laps": 57, "status": "classified", "officialStatus": "Finished", "finishTime": "+33.017", "gapToLeaderSeconds": 33.017 },
+      { "position": 4, "driver": "Max Verstappen", "driverCode": "VER", "team": "Red Bull", "laps": 57, "status": "classified", "officialStatus": "Finished", "finishTime": "+34.254", "gapToLeaderSeconds": 34.254 },
+      { "position": 5, "driver": "Lando Norris", "driverCode": "NOR", "team": "McLaren", "laps": 57, "status": "classified", "officialStatus": "Finished", "finishTime": "+39.131", "gapToLeaderSeconds": 39.131 },
+      { "position": 6, "driver": "Lewis Hamilton", "driverCode": "HAM", "team": "Ferrari", "laps": 57, "status": "classified", "officialStatus": "Finished", "finishTime": "+57.518", "gapToLeaderSeconds": 57.518 },
+      { "position": 7, "driver": "Charles Leclerc", "driverCode": "LEC", "team": "Ferrari", "laps": 57, "status": "classified", "officialStatus": "Finished", "finishTime": "+58.001", "gapToLeaderSeconds": 58.001 },
+      { "position": 8, "driver": "Isack Hadjar", "driverCode": "HAD", "team": "Red Bull", "laps": 57, "status": "classified", "officialStatus": "Finished", "finishTime": "+59.323", "gapToLeaderSeconds": 59.323 },
+      { "position": 9, "driver": "Liam Lawson", "driverCode": "LAW", "team": "RB F1 Team", "laps": 56, "status": "classified", "officialStatus": "Lapped", "finishTime": "+1 lap", "gapToLeaderSeconds": null },
+      { "position": 10, "driver": "Gabriel Bortoleto", "driverCode": "BOR", "team": "Audi", "laps": 56, "status": "classified", "officialStatus": "Lapped", "finishTime": "+1 lap", "gapToLeaderSeconds": null },
+      { "position": 11, "driver": "Oliver Bearman", "driverCode": "BEA", "team": "Haas F1 Team", "laps": 56, "status": "classified", "officialStatus": "Lapped", "finishTime": "+1 lap", "gapToLeaderSeconds": null },
+      { "position": 12, "driver": "Nico Hülkenberg", "driverCode": "HUL", "team": "Audi", "laps": 56, "status": "classified", "officialStatus": "Lapped", "finishTime": "+1 lap", "gapToLeaderSeconds": null },
+      { "position": 13, "driver": "Franco Colapinto", "driverCode": "COL", "team": "Alpine F1 Team", "laps": 56, "status": "classified", "officialStatus": "Lapped", "finishTime": "+1 lap", "gapToLeaderSeconds": null },
+      { "position": 14, "driver": "Pierre Gasly", "driverCode": "GAS", "team": "Alpine F1 Team", "laps": 56, "status": "classified", "officialStatus": "Lapped", "finishTime": "+1 lap", "gapToLeaderSeconds": null },
+      { "position": 15, "driver": "Carlos Sainz", "driverCode": "SAI", "team": "Williams", "laps": 56, "status": "classified", "officialStatus": "Lapped", "finishTime": "+1 lap", "gapToLeaderSeconds": null },
+      { "position": 16, "driver": "Rafael Câmara", "driverCode": "CAM", "team": "Haas F1 Team", "laps": 56, "status": "classified", "officialStatus": "Lapped", "finishTime": "+1 lap", "gapToLeaderSeconds": null },
+      { "position": 17, "driver": "Alexander Albon", "driverCode": "ALB", "team": "Williams", "laps": 55, "status": "classified", "officialStatus": "Lapped", "finishTime": "+2 laps", "gapToLeaderSeconds": null },
+      { "position": 18, "driver": "Sergio Pérez", "driverCode": "PER", "team": "Cadillac F1 Team", "laps": 55, "status": "classified", "officialStatus": "Lapped", "finishTime": "+2 laps", "gapToLeaderSeconds": null },
+      { "position": 19, "driver": "Valtteri Bottas", "driverCode": "BOT", "team": "Cadillac F1 Team", "laps": 54, "status": "classified", "officialStatus": "Lapped", "finishTime": "+3 laps", "gapToLeaderSeconds": null },
+      { "position": 20, "driver": "Fernando Alonso", "driverCode": "ALO", "team": "Aston Martin", "laps": 34, "status": "retired", "officialStatus": "Retired", "finishTime": null, "gapToLeaderSeconds": null },
+      { "position": 21, "driver": "Lance Stroll", "driverCode": "STR", "team": "Aston Martin", "laps": 25, "status": "retired", "officialStatus": "Retired", "finishTime": null, "gapToLeaderSeconds": null },
+      { "position": 22, "driver": "Arvid Lindblad", "driverCode": "LIN", "team": "RB F1 Team", "laps": 12, "status": "retired", "officialStatus": "Retired", "finishTime": null, "gapToLeaderSeconds": null }
+    ]
+  }
 }

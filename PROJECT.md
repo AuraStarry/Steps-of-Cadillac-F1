@@ -5,7 +5,7 @@
 ## ⚡ 快速入口
 - **階段**: Phase 1 進行中（前端骨架已啟動）
 - **DOING**: 共用 Benchmark Framework 第二階段視覺增強（branding / header hierarchy / SEO polish）
-- **最後更新**: 2026-11-29 Session 98（隱藏尚無 session 資料的未來 round）
+- **最後更新**: 2026-12-05 Session 99（Qatar GP race backfill）
 
 ## 📋 當前 Phase TODO（按開發順序）
 
@@ -64,6 +64,11 @@
   3) Change Log
 
 ## 📝 Change Log
+### 2026-12-05
+- 補齊 2026 R22 Qatar GP `race.entries`：依 FIA final classification / Formula 1 official result 寫入 Antonelli 勝出、Bortoleto P10 積分線、Pérez P18 / +2 laps、Bottas P19 / +3 laps，以及 Alonso、Stroll、Lindblad 的退賽分類。
+- 新增 Qatar `cadillac.driverNotes`：Pérez 聚焦從 P22 執行乾淨兩停、但仍受 Lusail 高速／高退化賽道的 pace deficit 限制；Bottas 聚焦雙車五站以來首次共同完賽、off-track mistake 與後半段 blue flags／dirty air 對節奏的限制。
+- 保留既有 qualifying-only `historicalContext`，未混入 Sunday race narrative；Qatar JSON integrity check 與 `pnpm build` 通過。
+
 ### 2026-11-29
 - Qualifying 與 Race page model 現在都只會將實際含有對應 session `entries` 的 round 送往 cards 和 trend chart；未開賽或尚無該 session 結果的 future round 不再顯示成空白資料區塊。
 - 因此 Qatar 目前僅顯示在 Qualifying，直到正賽資料寫入前不會顯示在 Race；Abu Dhabi 則在兩個 mode 都暫時隱藏。
